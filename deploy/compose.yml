@@ -45,7 +45,7 @@ services:
 
   # Only a new server runs its own Navidrome: COMPOSE_PROFILES=navidrome.
   navidrome:
-    image: deluan/navidrome:0.64.2
+    image: deluan/navidrome:0.65.0
     profiles: [navidrome]
     restart: unless-stopped
     ports:
